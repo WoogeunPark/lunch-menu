@@ -108,7 +108,7 @@
       let eaten = [];
       try {
         eaten = await eatenThisWeek();
-        note.textContent = eaten.length ? `이번 주에 먹은 ${eaten.join(", ")}은(는) 뺐어요` : "";
+        note.textContent = eaten.length ? `이번 주에 먹은 ${eaten.length}개(${eaten.join(", ")})는 빼고 골랐어요` : "";
       } catch {
         note.textContent = "기록을 못 불러와서 전체 메뉴에서 골랐어요";
       }
